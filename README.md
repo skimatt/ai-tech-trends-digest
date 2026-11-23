@@ -11,19 +11,19 @@
 
 ---
 
-## 📅 Latest Snapshot: `21 November 2026, 05:46 UTC`
+## 📅 Latest Snapshot: `23 November 2026, 05:55 UTC`
 
 ### 🔥 Top Trending Open-Source AI Repositories
 Repositories gaining high momentum across the open-source developer ecosystem:
 
 | Repository | Stars | Language | Key Focus & Topics |
 | :--- | :---: | :---: | :--- |
-| **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)**<br>*An AI skill that provides design intelligence for building professional UI/UX across multiple p...* | ⭐ 152,223 | `Python` | `ai-skills` `antigravity` `claude` `claude-code` |
-| **[ruvnet/RuView](https://github.com/ruvnet/RuView)**<br>*π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitorin...* | ⭐ 104,706 | `Rust` | `claude` `claude-code` `esp32` `firmware` |
-| **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)**<br>*Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, ...* | ⭐ 91,002 | `TypeScript` | `agent` `ai` `dashboard` `gemini-cli-extension` |
-| **[ruvnet/ruflo](https://github.com/ruvnet/ruflo)**<br>*🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous wor...* | ⭐ 82,173 | `TypeScript` | `agent-memory` `agent-orchestration` `agentic-ai` `agentic-workflow` |
-| **[Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)**<br>*Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful loc...* | ⭐ 68,474 | `JavaScript` | `agent-computer` `agent-harness` `agent-orchestration` `agentic-ai` |
-| **[bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view)**<br>*God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open s...* | ⭐ 66,146 | `JavaScript` | `3d-globe` `cesium` `flight-tracking` `geospatial` |
+| **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)**<br>*An AI skill that provides design intelligence for building professional UI/UX across multiple p...* | ⭐ 152,954 | `Python` | `ai-skills` `antigravity` `claude` `claude-code` |
+| **[ruvnet/RuView](https://github.com/ruvnet/RuView)**<br>*π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitorin...* | ⭐ 104,863 | `Rust` | `claude` `claude-code` `esp32` `firmware` |
+| **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)**<br>*Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, ...* | ⭐ 91,079 | `TypeScript` | `agent` `ai` `dashboard` `gemini-cli-extension` |
+| **[ruvnet/ruflo](https://github.com/ruvnet/ruflo)**<br>*🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous wor...* | ⭐ 82,293 | `TypeScript` | `agent-memory` `agent-orchestration` `agentic-ai` `agentic-workflow` |
+| **[Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)**<br>*Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful loc...* | ⭐ 68,521 | `JavaScript` | `agent-computer` `agent-harness` `agent-orchestration` `agentic-ai` |
+| **[bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view)**<br>*God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open s...* | ⭐ 66,411 | `JavaScript` | `3d-globe` `cesium` `flight-tracking` `geospatial` |
 
 ---
 
@@ -32,12 +32,12 @@ State-of-the-art architectures and checkpoints trending on Hugging Face:
 
 | Model Identifier | Primary Task | Community Likes | Direct Link |
 | :--- | :---: | :---: | :---: |
-| **`thinkingmachines/Inkling-2-Mini`** | `image-text-to-text` | ❤️ 867 | [Inspect Model →](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
-| **`Sentinel7/h3`** | `text-generation` | ❤️ 416 | [Inspect Model →](https://huggingface.co/Sentinel7/h3) |
-| **`higurashi-ai/Haru-4B`** | `audio-to-audio` | ❤️ 5,702 | [Inspect Model →](https://huggingface.co/higurashi-ai/Haru-4B) |
-| **`harness-hub/Qwen3.8-27B-pi-adapted`** | `image-text-to-text` | ❤️ 871 | [Inspect Model →](https://huggingface.co/harness-hub/Qwen3.8-27B-pi-adapted) |
-| **`unsloth/Inkling-2-Mini-GGUF`** | `image-text-to-text` | ❤️ 278 | [Inspect Model →](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF) |
-| **`Qwen/Qwen3.8-27B`** | `image-text-to-text` | ❤️ 20,821 | [Inspect Model →](https://huggingface.co/Qwen/Qwen3.8-27B) |
+| **`thinkingmachines/Inkling-2-Mini`** | `image-text-to-text` | ❤️ 5,101 | [Inspect Model →](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
+| **`unsloth/Inkling-2-Mini-GGUF`** | `image-text-to-text` | ❤️ 925 | [Inspect Model →](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF) |
+| **`inworld/voice-isolator`** | `audio-to-audio` | ❤️ 652 | [Inspect Model →](https://huggingface.co/inworld/voice-isolator) |
+| **`tencent/Hy4-flash`** | `image-text-to-text` | ❤️ 626 | [Inspect Model →](https://huggingface.co/tencent/Hy4-flash) |
+| **`harness-hub/Qwen3.8-27B-pi-adapted`** | `image-text-to-text` | ❤️ 996 | [Inspect Model →](https://huggingface.co/harness-hub/Qwen3.8-27B-pi-adapted) |
+| **`AtomicChat/Inkling-2-Mini-Uncensored-GGUF`** | `image-text-to-text` | ❤️ 523 | [Inspect Model →](https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF) |
 
 ---
 
